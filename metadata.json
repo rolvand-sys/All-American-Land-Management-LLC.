@@ -1,0 +1,10 @@
+{
+  "name": "All American Land Management LLC",
+  "description": "All American Land Management LLC | Forestry Mulching, Invasive Removal & Excavating — Seffner & Central Florida\n811 Garden Oaks Square, Seffner, FL 33584 · (813) 669-3821\nForestry Mulching • Land Management • Invasive Removal • Field Edge Clearing • Grading & Excavation",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
